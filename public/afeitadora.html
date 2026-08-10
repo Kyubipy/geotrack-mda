@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0d10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f7f8fa" media="(prefers-color-scheme: light)">
+<title>Afeitadora · Philips MG3919 / MG3939</title>
+<style>
+  :root {
+    --bg: #f7f8fa;
+    --card: #ffffff;
+    --text: #14181d;
+    --muted: #5d6773;
+    --line: #e3e7ec;
+    --accent: #2f6df6;
+    --danger: #b42318;
+    --danger-bg: #fef3f2;
+    --danger-line: #fecdc9;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0b0d10;
+      --card: #14181d;
+      --text: #e8ecf1;
+      --muted: #8d99a7;
+      --line: #242b33;
+      --accent: #6c9bff;
+      --danger: #ff9c8f;
+      --danger-bg: #2a1614;
+      --danger-line: #5c2a24;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: max(1.25rem, env(safe-area-inset-top)) 1.25rem
+             max(2.5rem, env(safe-area-inset-bottom));
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 34rem; margin: 0 auto; }
+
+  a.back {
+    display: inline-block;
+    min-height: 44px;
+    line-height: 44px;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 0.9rem;
+  }
+  h1 { margin: 0.25rem 0 0.2rem; font-size: 1.5rem; letter-spacing: -0.02em; }
+  .sub { margin: 0 0 1.5rem; color: var(--muted); font-size: 0.92rem; }
+
+  h2 {
+    margin: 2rem 0 0.6rem;
+    font-size: 1.12rem;
+    letter-spacing: -0.01em;
+    padding-bottom: 0.35rem;
+    border-bottom: 1px solid var(--line);
+  }
+  h3 { margin: 1.25rem 0 0.35rem; font-size: 0.98rem; }
+  p { margin: 0.5rem 0; }
+  ul, ol { margin: 0.5rem 0; padding-left: 1.35rem; }
+  li { margin: 0.3rem 0; }
+  li::marker { color: var(--muted); }
+
+  .danger {
+    margin: 1.25rem 0;
+    padding: 0.9rem 1rem;
+    background: var(--danger-bg);
+    border: 1px solid var(--danger-line);
+    border-left: 4px solid var(--danger);
+    border-radius: 0.6rem;
+  }
+  .danger strong { color: var(--danger); }
+  .danger p:first-child { margin-top: 0; }
+  .danger p:last-child { margin-bottom: 0; }
+
+  .note {
+    margin: 1rem 0;
+    padding: 0.85rem 1rem;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 0.6rem;
+    font-size: 0.93rem;
+  }
+  .note p:first-child { margin-top: 0; }
+  .note p:last-child { margin-bottom: 0; }
+
+  .scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 0.75rem 0; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
+  caption { text-align: left; color: var(--muted); font-size: 0.85rem; padding-bottom: 0.4rem; }
+  th, td { text-align: left; padding: 0.5rem 0.6rem; border-bottom: 1px solid var(--line); }
+  th { font-weight: 600; white-space: nowrap; }
+  td.n { color: var(--muted); font-variant-numeric: tabular-nums; width: 2.2rem; }
+  tbody tr:last-child td { border-bottom: none; }
+
+  .fig {
+    display: inline-block;
+    font-size: 0.78rem;
+    color: var(--muted);
+    border: 1px solid var(--line);
+    border-radius: 0.3rem;
+    padding: 0 0.3rem;
+    margin-left: 0.25rem;
+    white-space: nowrap;
+  }
+  footer {
+    margin-top: 2.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 0.82rem;
+  }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="/">← inicio</a>
+
+  <h1>Afeitadora Philips Norelco</h1>
+  <p class="sub">Multigroom MG3919 / MG3939 — resumen del manual, en español.</p>
+
+  <div class="danger">
+    <p><strong>Las tres reglas que importan</strong></p>
+    <ol>
+      <li><strong>El mango nunca se moja.</strong> Ni bajo el grifo, ni sumergido. Mojar el mango
+        causa daño irreversible y deja el producto inutilizable. Solo se enjuagan los cabezales
+        y las protecciones, y solo cuando están fuera del mango.</li>
+      <li><strong>No funciona enchufada.</strong> Solo anda sin cable. Si está conectada, no
+        prende: es normal, no está fallada.</li>
+      <li><strong>No se seca con toalla ni paño.</strong> Frotar el elemento de corte daña los
+        dientes. Se sacude el agua y se deja secar al aire.</li>
+    </ol>
+  </div>
+
+  <h2>Cargar</h2>
+  <ul>
+    <li>Cargala <strong>antes del primer uso</strong>, y después cuando notes que el motor va más lento.</li>
+    <li>Carga completa: <strong>10 h en la MG3919</strong>, <strong>8 h en la MG3939</strong>.</li>
+    <li>Rinde <strong>hasta 60 minutos</strong> de uso sin cable.</li>
+    <li>El indicador queda con luz continua mientras está conectada al enchufe.</li>
+  </ul>
+  <ol>
+    <li>Asegurate de que esté apagada.</li>
+    <li>Clavija chica del cable USB en el puerto de abajo del producto. <span class="fig">Fig. 3</span></li>
+    <li>El otro extremo del USB a la fuente de alimentación. <span class="fig">Fig. 4</span></li>
+    <li>La fuente al tomacorriente. <span class="fig">Fig. 5</span></li>
+    <li>Al terminar, sacá la clavija y desenchufá la fuente.</li>
+  </ol>
+  <div class="note">
+    <p><strong>La fuente no viene incluida.</strong> Necesitás una certificada de <strong>5 V y
+    1 A o más</strong> (Philips recomienda la HQ87). Enchufala directo a la pared, sin
+    alargue.</p>
+    <p>Cargala y usala entre <strong>5 °C y 35 °C</strong>; fuera de ese rango se acorta la vida de
+    la batería. Si pasó por un cambio fuerte de temperatura, presión o humedad, dejala aclimatar
+    30 minutos antes de usarla.</p>
+  </div>
+
+  <h2>Las piezas <span class="fig">Fig. 1</span></h2>
+  <div class="scroll">
+    <table>
+      <tbody>
+        <tr><td class="n">1</td><td>Cortadora de vello de nariz y orejas</td></tr>
+        <tr><td class="n">2</td><td>Elemento de corte (MG3919)</td></tr>
+        <tr><td class="n">3</td><td>Cortadora de precisión (MG3939)</td></tr>
+        <tr><td class="n">4</td><td>Elemento de corte (MG3939)</td></tr>
+        <tr><td class="n">5</td><td>Botón de encendido / apagado</td></tr>
+        <tr><td class="n">6</td><td>Mango</td></tr>
+        <tr><td class="n">7</td><td>Toma para la clavija chica</td></tr>
+        <tr><td class="n">8</td><td>Cable USB</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="sub">Además vienen el cepillo de limpieza y la funda, que no salen en el dibujo.</p>
+
+  <h3>Las protecciones y qué largo dejan</h3>
+  <div class="scroll">
+    <table>
+      <caption>El número de cada protección es el largo en milímetros que te queda.</caption>
+      <thead><tr><th></th><th>Protección</th><th>Largo</th></tr></thead>
+      <tbody>
+        <tr><td class="n">9</td><td>Rastrojo</td><td>1 mm (3/64")</td></tr>
+        <tr><td class="n">10</td><td>Barba</td><td>3 mm (1/8")</td></tr>
+        <tr><td class="n">11</td><td>Barba</td><td>5 mm (3/16")</td></tr>
+        <tr><td class="n">12</td><td>Barba</td><td>7 mm (9/32")</td></tr>
+        <tr><td class="n">13</td><td>Rastrojo (MG3919)</td><td>2 mm (5/64")</td></tr>
+        <tr><td class="n">14</td><td>Cabello</td><td>9 mm (3/8")</td></tr>
+        <tr><td class="n">15</td><td>Cabello</td><td>12 mm (15/32")</td></tr>
+        <tr><td class="n">16</td><td>Cabello</td><td>16 mm (21/32")</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Cambiar cabezales y protecciones</h2>
+  <ul>
+    <li><strong>Sacar un elemento de corte:</strong> pulgar debajo de los dientes y tirá suave
+      hacia arriba hasta que salga del mango. <span class="fig">Fig. 6</span></li>
+    <li><strong>Poner un elemento de corte:</strong> insertá la muesca de plástico de atrás en la
+      ranura guía del mango, y presioná suave los dientes hacia abajo hasta que encaje.
+      <span class="fig">Fig. 7</span></li>
+    <li><strong>Sacar la cortadora de nariz y orejas:</strong> dedo en el hueco de atrás y empujá
+      hasta que se desconecte. Poné la otra mano abajo para que no caiga al piso.
+      <span class="fig">Fig. 8</span></li>
+    <li><strong>Poner una protección:</strong> deslizá la parte de adelante en los dientes y
+      presioná la muesca de plástico de atrás hacia abajo hasta que encaje.
+      <span class="fig">Fig. 9</span></li>
+    <li><strong>Sacar una protección:</strong> levantá con cuidado la parte de atrás y deslizala
+      para afuera. <span class="fig">Fig. 10</span></li>
+  </ul>
+  <p>Para prender o apagar, un solo toque al botón. <span class="fig">Fig. 11</span></p>
+
+  <h2>Barba y bigote</h2>
+  <p>Peinala siempre con un peine fino antes de empezar a recortar.</p>
+
+  <h3>Sin protector — al ras y para definir</h3>
+  <p>Deja el vello a unos 0,5 mm. Sirve para líneas limpias en la barba, el cuello y las patillas.</p>
+  <ul>
+    <li>Para cortar cerca de la piel: apoyá el <strong>lado plano</strong> del elemento contra la
+      piel y movete <strong>a contrapelo</strong>. <span class="fig">Fig. 12</span></li>
+    <li>Para delinear el contorno: sostenelo <strong>perpendicular</strong> a la piel y movelo
+      hacia arriba y abajo con una presión leve. <span class="fig">Fig. 13</span></li>
+  </ul>
+
+  <h3>Con protección — largo uniforme</h3>
+  <ul>
+    <li>Elegí la protección según los milímetros que quieras dejar y encajala en el elemento de corte.</li>
+    <li>Movete <strong>a contrapelo</strong>: es la forma más efectiva de recortar.</li>
+    <li>La superficie de la protección tiene que estar <strong>siempre en contacto con la piel</strong>.</li>
+  </ul>
+
+  <h2>Cabello</h2>
+  <ul>
+    <li>Peinate antes de empezar. Mejor con el cabello limpio y seco.</li>
+    <li>Poné la protección de cabello y movete <strong>lentamente y a contrapelo</strong>,
+      presionando ligeramente. <span class="fig">Fig. 14</span></li>
+    <li>Pasá varias veces por el mismo lugar para asegurarte de cortar todo.</li>
+    <li>Sacudí el pelo acumulado con golpecitos, para que no se junte entre el elemento de corte
+      y la protección.</li>
+  </ul>
+
+  <h2>Cortadora de precisión <span class="fig">solo MG3939</span></h2>
+  <p>Para líneas finas y contornos cortos, hasta 0,5 mm de largo.</p>
+  <ul>
+    <li>Sostené el cabezal <strong>perpendicular a la piel</strong> y deslizalo hacia arriba y
+      hacia abajo con presión suave. <span class="fig">Fig. 15</span></li>
+  </ul>
+
+  <h2>Nariz y orejas</h2>
+  <div class="note">
+    <p><strong>No es para dejarlo pelado.</strong> Esta cortadora no está diseñada para afeitar al
+    ras: los vellos de la nariz y del canal auditivo cumplen una función de protección y no hay
+    que sacarlos por completo. La idea es <em>disminuir su extensión</em>, nada más.</p>
+  </div>
+  <ul>
+    <li>Fosas nasales limpias, y canales de la oreja limpios y sin cera.</li>
+    <li><strong>No lo insertes de más: máximo 5 mm</strong> (3/16") dentro de la nariz o del oído.</li>
+    <li>Movimientos firmes y giratorios, para que el elemento alcance todos los vellos.</li>
+  </ul>
+  <h3>Nariz</h3>
+  <p>Insertá con cuidado en una fosa y movés la punta hacia dentro y hacia fuera con movimientos
+    firmes y giratorios. <span class="fig">Fig. 16</span></p>
+  <h3>Orejas</h3>
+  <ol>
+    <li>Pasá lentamente por la oreja externa para los vellos que sobresalen del borde.</li>
+    <li>Después insertá con cuidado en el canal auditivo externo, y movés la punta hacia dentro y
+      hacia fuera con giros. <span class="fig">Fig. 16</span></li>
+  </ol>
+  <p>Limpiala después de cada uso, siempre.</p>
+
+  <h2>Para que corte mejor</h2>
+  <ul>
+    <li><strong>La primera vez, empezá con la protección más larga.</strong> Así te
+      familiarizás con el aparato antes de comprometerte a un largo corto.</li>
+    <li>El pelo no crece todo en la misma dirección: probá recortar en varias direcciones
+      (hacia arriba, hacia abajo, hacia los costados).</li>
+    <li>Movimientos suaves, sin apurar.</li>
+    <li>Vello <strong>limpio y seco</strong>. El vello húmedo se pega al cuerpo y corta peor.</li>
+    <li>Si se acumula mucho pelo, sacalo antes o durante el uso.</li>
+    <li>Por higiene, que la use <strong>una sola persona</strong>.</li>
+  </ul>
+
+  <h2>Limpieza</h2>
+  <p>Después de cada uso. Apagala y desconectá la fuente antes de empezar. Solo agua fría o tibia.</p>
+
+  <h3>Con el cepillo</h3>
+  <ol>
+    <li>Sacá la protección y limpiala con el cepillo.</li>
+    <li>Sacá el elemento de corte y limpiá los dientes y el interior con el cepillo.
+      <span class="fig">Fig. 17</span></li>
+    <li>Limpiá el interior de la cámara donde se acumula el vello. <span class="fig">Fig. 18</span></li>
+  </ol>
+
+  <h3>En el grifo</h3>
+  <ol>
+    <li>Quitá la protección y el elemento de corte del producto, y enjuagalos.
+      <span class="fig">Fig. 19</span></li>
+    <li>Sacudí el exceso de agua y dejá secar al aire <strong>por completo</strong> antes de
+      volver a colocarlos. <span class="fig">Fig. 20</span></li>
+  </ol>
+
+  <h3>La cortadora de nariz y orejas</h3>
+  <ol>
+    <li>Separala del mango y enjuagá el cabezal con agua de la llave. <span class="fig">Fig. 21</span></li>
+    <li>Para una limpieza a fondo, sumergí el cabezal unos minutos en un recipiente con agua
+      caliente para ablandar los residuos, y después enjuagalo.</li>
+    <li>Sacudí el exceso de agua y dejá secar al aire antes de volver a armarla.</li>
+  </ol>
+
+  <div class="danger">
+    <p><strong>Nunca:</strong> enjuagar o sumergir el mango · dejar entrar agua en la cámara de
+    acumulación de vello · usar estropajos, abrasivos, gasolina o acetona · secar el elemento de
+    corte con toalla, cepillo o paño.</p>
+    <p>El mango se limpia con un paño seco, nada más.</p>
+  </div>
+
+  <h2>Guardar</h2>
+  <ul>
+    <li>Apagada y con la fuente desenchufada de la pared.</li>
+    <li><strong>No enrolles el cable USB alrededor del producto.</strong></li>
+    <li>Verificá que todo esté seco y guardá el producto, la fuente y los accesorios en la funda.</li>
+    <li>En un lugar seguro y seco, donde no se aplaste ni se golpee. Nunca donde pueda caer a una
+      bañera, un lavabo o cualquier recipiente con agua.</li>
+  </ul>
+
+  <h2>Datos útiles</h2>
+  <ul>
+    <li>El número de modelo completo está en la parte de abajo del producto y del empaque, y en el
+      recibo o la confirmación del pedido.</li>
+    <li>Batería recargable <strong>NiMH</strong>: hay que desecharla apropiadamente, no en la
+      basura común.</li>
+    <li>Garantía de <strong>2 años</strong> por defectos de materiales y de fabricación. No cubre
+      accidentes ni mal uso, y <strong>los elementos de corte y las protecciones quedan afuera</strong>
+      porque son piezas de desgaste.</li>
+    <li>Devolución del dinero dentro de los <strong>45 días</strong> de la compra, con el recibo
+      original.</li>
+    <li>Soporte Philips: philips.com/support · 1-800-243-3050.</li>
+  </ul>
+
+  <footer>
+    Resumen de las instrucciones del folleto Philips Norelco Multigroom MG3919 / MG3939
+    (3000.125.5321.1, 2024). Ante una duda de seguridad, manda el folleto original.
+  </footer>
+</main>
+</body>
+</html>
