@@ -1,4 +1,6 @@
 {
-  "name": "s23ultra",
-  "version": 2
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "outputDirectory": "public",
+  "cleanUrls": true,
+  "trailingSlash": false
 }
